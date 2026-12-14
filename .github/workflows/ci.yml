@@ -1,0 +1,19 @@
+name: verify
+on: [push, pull_request]
+jobs:
+  clean-runner:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Environment
+        run: |
+          python3 --version
+          uname -a
+      - name: Run assessment harness
+        run: bash run_all.sh
+      - name: Show evidence
+        run: |
+          for f in evidence/bench.log evidence/negotiation.log evidence/SHA256SUMS; do
+            echo "===== $f ====="
+            cat "$f"
+          done
