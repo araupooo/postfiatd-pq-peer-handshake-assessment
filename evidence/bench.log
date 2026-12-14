@@ -1,18 +1,18 @@
 implementation=kyber-py pure-python (timings are upper bound)
 ML-KEM-768 ek_bytes=1184 ct_bytes=1088 ss_bytes=32
 ML-KEM-768 decaps_agrees=True implicit_rejection=True
-ML-KEM-768 ek_sha256=c996d20f8028889538218803a2eb3bdf55c80ec52e77e568747fc0ee7e23e9e6
-ML-KEM-768 keygen_ms_median=4.542 min=4.148 n=20
-ML-KEM-768 encaps_ms_median=6.044 min=5.737 n=20
-ML-KEM-768 decaps_ms_median=7.871 min=7.491 n=20
+ML-KEM-768 ek_sha256=6d32be0227418f5a3f42f92b99664f762bab04cd97b5576f0c07839c8b5a7d33
+ML-KEM-768 keygen_ms_median=4.431 min=4.087 n=20
+ML-KEM-768 encaps_ms_median=5.846 min=5.577 n=20
+ML-KEM-768 decaps_ms_median=8.282 min=7.710 n=20
 ML-KEM-768 hybrid_client_hello_key_share_bytes=1216
 ML-KEM-768 hybrid_server_key_share_bytes=1120
 ML-KEM-1024 ek_bytes=1568 ct_bytes=1568 ss_bytes=32
 ML-KEM-1024 decaps_agrees=True implicit_rejection=True
-ML-KEM-1024 ek_sha256=9665d9c84d3181383d1ac6327340f5a865c75e800f9bff09d901f961c2cbacb5
-ML-KEM-1024 keygen_ms_median=6.707 min=6.181 n=20
-ML-KEM-1024 encaps_ms_median=8.048 min=7.914 n=20
-ML-KEM-1024 decaps_ms_median=11.720 min=10.342 n=20
+ML-KEM-1024 ek_sha256=60332954115bf93811b8519d0393f7e4dae3c99c6cb310711bc286f6537cf67f
+ML-KEM-1024 keygen_ms_median=6.390 min=6.158 n=20
+ML-KEM-1024 encaps_ms_median=8.050 min=7.891 n=20
+ML-KEM-1024 decaps_ms_median=10.498 min=10.389 n=20
 ML-KEM-1024 hybrid_client_hello_key_share_bytes=1600
 ML-KEM-1024 hybrid_server_key_share_bytes=1600
 bench=PASS
